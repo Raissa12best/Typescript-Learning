@@ -1,0 +1,18 @@
+// Solve all the typing issues in the code without changing the implementation
+var sendMessage = function (message) {
+    if (typeof message.text === 'string') {
+        return message.text.toUpperCase();
+    }
+    else {
+        return "Text does not exist in the input sorry";
+    }
+};
+console.log(sendMessage({ to: 'Alice' }));
+// const sendMessage = (message: { to: string; text?: string }) => {
+//   return message.text.toUpperCase();
+// };
+// sendMessage({ to: 'Alice' });
+// const sendMessage = (message: { to: string; text?: string }) => {
+//   return message.text?.toUpperCase();
+// };
+// sendMessage({ to: 'Alice' });
